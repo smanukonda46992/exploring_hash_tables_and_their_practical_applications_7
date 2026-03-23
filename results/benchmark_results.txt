@@ -1,0 +1,54 @@
+======================================================================
+HASH TABLE BENCHMARK RESULTS
+Author: Sai Mohan Manukonda (smanukonda46992)
+Student ID: 005046992
+======================================================================
+
+1. LOAD FACTOR ANALYSIS
+----------------------------------------------------------------------
+Load Factor  SC Avg Probes   OA Avg Probes   SC Time      OA Time     
+----------------------------------------------------------------------
+0.1          1.05            1.06            3.14         3.34        
+0.2          1.10            1.13            3.50         3.43        
+0.3          1.15            1.21            3.10         4.14        
+0.4          1.21            1.36            3.66         4.05        
+0.5          1.25            1.49            7.02         4.26        
+0.6          1.31            1.77            2.50         4.80        
+0.7          1.34            2.12            2.47         5.47        
+0.8          1.41            3.04            2.54         7.32        
+0.9          1.44            5.75            2.53         12.97       
+
+2. PROBING STRATEGY COMPARISON
+----------------------------------------------------------------------
+Strategy        Avg Probes   Max Probes   Collision %  Time (ms)   
+----------------------------------------------------------------------
+linear          1.95         63           94.9         11.87       
+quadratic       1.71         20           71.1         11.50       
+double          1.63         15           113.0        16.10       
+
+3. HASH FUNCTION DISTRIBUTION
+----------------------------------------------------------------------
+
+Division Method:
+  Bucket Utilization: 100.0%
+  Max Bucket Size: 10
+  Variance: 0.09
+
+Multiplication Method:
+  Bucket Utilization: 100.0%
+  Max Bucket Size: 11
+  Variance: 0.27
+
+Universal Hashing:
+  Bucket Utilization: 100.0%
+  Max Bucket Size: 11
+  Variance: 0.15
+
+4. OPERATION BENCHMARKS (ms)
+----------------------------------------------------------------------
+Operation            Sep. Chain      OA Linear       OA Double      
+----------------------------------------------------------------------
+Insert               12.60           23.09           25.60          
+Search (Hit)         1.11            3.88            4.07           
+Search (Miss)        1.14            6.26            6.02           
+Delete               0.66            1.51            1.90           
